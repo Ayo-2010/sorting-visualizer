@@ -2,6 +2,14 @@
 
 A bar chart that sorts itself, one comparison at a time.
 
+## Screenshots
+
+### Homepage
+![Homepage](./assets/screenshots/homepage.png)
+
+### Mobile view
+![Mobile view](./assets/screenshots/mobile.png)
+
 ## Features
 
 - Bubble, selection, insertion and quick sort
